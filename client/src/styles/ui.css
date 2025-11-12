@@ -1,0 +1,68 @@
+:root {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  color: #e6f7ff;
+  background: #02111d;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 20% 20%, #043355, #02111d 70%);
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  display: block;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  background: linear-gradient(120deg, #0f75b3, #1eb6d9);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.touch-controls {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.touch-joystick {
+  position: absolute;
+  bottom: 18vh;
+  left: 8vw;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(12, 38, 61, 0.4);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  pointer-events: auto;
+}
+
+.touch-button {
+  position: absolute;
+  bottom: 20vh;
+  right: 8vw;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 16px;
+  pointer-events: auto;
+}
+
+.touch-performance {
+  bottom: 35vh;
+  right: 8vw;
+  width: 70px;
+  height: 70px;
+}
